@@ -71,6 +71,15 @@
   "resolved": "2026-10-07",
   "type": "village"
  },
+ "בית גמליאל": {
+  "cc": "il",
+  "display_name": "בית גמליאל, מועצה אזורית חבל יבנה, נפת רחובות, מחוז המרכז, ישראל",
+  "lat": 31.8582123,
+  "lon": 34.7639246,
+  "osm_id": 7184219,
+  "resolved": "2026-12-02",
+  "type": "village"
+ },
  "בריסל": {
   "cc": "be",
   "display_name": "בריסל, Brussel-Hoofdstad - Bruxelles-Capitale, Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest, בֶּלְגְיָה",
