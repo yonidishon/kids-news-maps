@@ -71,6 +71,15 @@
   "resolved": "2026-10-07",
   "type": "village"
  },
+ "ביריה": {
+  "cc": "il",
+  "display_name": "ביריה, נפת צפת, מחוז הצפון, ישראל",
+  "lat": 32.9775883,
+  "lon": 35.5006493,
+  "osm_id": 21227710,
+  "resolved": "2026-12-03",
+  "type": "village"
+ },
  "בריסל": {
   "cc": "be",
   "display_name": "בריסל, Brussel-Hoofdstad - Bruxelles-Capitale, Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest, בֶּלְגְיָה",
