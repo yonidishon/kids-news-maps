@@ -71,6 +71,15 @@
   "resolved": "2026-10-07",
   "type": "village"
  },
+ "בית אומר": {
+  "cc": "ps",
+  "display_name": "בית אומר, מועצה אזורית גוש עציון, שטח B, הגדה המערבית, الأراضي الفلسطينية",
+  "lat": 31.6210078,
+  "lon": 35.1030927,
+  "osm_id": 332956193,
+  "resolved": "2026-12-18",
+  "type": "town"
+ },
  "בריסל": {
   "cc": "be",
   "display_name": "בריסל, Brussel-Hoofdstad - Bruxelles-Capitale, Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest, בֶּלְגְיָה",
@@ -312,6 +321,15 @@
   "lon": 34.4982114,
   "osm_id": 92392967,
   "resolved": "2026-10-07",
+  "type": "village"
+ },
+ "ניר ישראל": {
+  "cc": "il",
+  "display_name": "ניר ישראל, נפת אשקלון, מחוז הדרום, 7950500, ישראל",
+  "lat": 31.6873424,
+  "lon": 34.6364148,
+  "osm_id": 630772880,
+  "resolved": "2026-12-18",
   "type": "village"
  },
  "ניר עוז": {
