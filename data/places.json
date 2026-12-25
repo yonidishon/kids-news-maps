@@ -71,6 +71,15 @@
   "resolved": "2026-10-07",
   "type": "village"
  },
+ "ביתוניא": {
+  "cc": "ps",
+  "display_name": "ביתוניא, שטח A, הגדה המערבית, 631, الأراضي الفلسطينية",
+  "lat": 31.8860239,
+  "lon": 35.1704423,
+  "osm_id": 246843682,
+  "resolved": "2026-12-25",
+  "type": "town"
+ },
  "בריסל": {
   "cc": "be",
   "display_name": "בריסל, Brussel-Hoofdstad - Bruxelles-Capitale, Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest, בֶּלְגְיָה",
